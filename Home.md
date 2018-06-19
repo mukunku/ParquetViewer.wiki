@@ -25,6 +25,7 @@ Changed your mind and want to load a different set of fields from the open parqu
 * Go to Edit → Add/Remove Fields (CTRL + F)
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/addremove.png)
+
 This will let you skip the File Analysis step
 
 ***
