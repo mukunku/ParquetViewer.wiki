@@ -9,12 +9,17 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 
 | Type of Data | Example(s) |
 | ------------ | ---------- |
-| NULL Check | WHERE field_name IS NULL   
-  WHERE field_name IS NOT NULL|
+| NULL Check | WHERE field_name IS NULL <br> WHERE field_name IS NOT NULL | 
+| NULL Check | WHERE field_name IS NULL WHERE field_name IS NOT NULL | 
+| Datetime | field_name >= #01/01/2000# |
+|  |  |
+|  |  |
+|  |  |
+|  |  |
 	
 
-Datetime	
-WHERE field_name >= #01/01/2000#
+	
+WHERE 
 Numeric	
 WHERE field_name <= 123.4
 String	
