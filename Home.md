@@ -52,4 +52,4 @@ This option can be located at the top right portion of the UI
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/1000to2000.png)
 
-You can increase the record count to view a larger window of records.
+Note: You can increase the record count to view a larger window of records.
