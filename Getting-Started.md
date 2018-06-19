@@ -1,4 +1,3 @@
-# Getting Started
 ## How to Open a Parquet File for Viewing:
 1. Go to File → Open (CTRL + O)
 
@@ -22,4 +21,6 @@
 Changed your mind and want to load a different set of fields from the open parquet file? 
 
 * Go to Edit → Add/Remove Fields (CTRL + F)
-** This will let you skip the File Analysis step
+
+![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/addremove.png)
+This will let you skip the File Analysis step
