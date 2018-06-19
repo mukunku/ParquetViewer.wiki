@@ -9,8 +9,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 
 | Type of Data | Example(s) |
 | ------------ | ---------- |
-| NULL Check | WHERE field_name IS NULL
-WHERE field_name IS NOT NULL |
+| NULL Check | WHERE field_name IS NULL    WHERE field_name IS NOT NULL|
 	
 
 Datetime	
