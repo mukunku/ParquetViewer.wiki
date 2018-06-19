@@ -22,14 +22,22 @@ The query can be entered in the Query Box located at the top of the UI:
 
 To execute you may either hit Enter or click the Execute button. The grid below will be updated with your results. This can be verified by looking at the bottom-left side of the status bar which will show how many records have been filtered by the query:
 
-| Type of Data | Example(s) |
-| ------------ | ---------- |
+| Before Query | After Query |
+| ------------ | ----------- |
+| ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/beforequery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/afterquery.png) |
 
 The Clear button will only remove the filter from the results in the grid below and will not clear the query text that you have entered.
 
 | Before Query | After Query |
 | ------------ | ----------- |
-| ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/beforequery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/afterquery.png) |
+| ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/afterquery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/beforequery.png) |
+
+It should be noted that queries will not run against the entire Parquet file but rather only the records that have been loaded into memory. For more information please see Query Scope.
+
+## Query Scope
+Currently, queries that are run only apply to records that have been loaded into the application (First 1000 records by default).
+
+To run your queries against more records you must increase the Record Count so that more data from the Apache Parquet file is loaded into the application. Loading more data into the application requires more RAM so this might become troublesome for really large files.
 
 
 	
