@@ -17,6 +17,8 @@
 * This is because records need to be loaded into memory in order to be displayed
 * This can be adjusted by the settings in the top-right corner
 
+***
+
 ## Selected Fields
 Changed your mind and want to load a different set of fields from the open parquet file? 
 
@@ -24,6 +26,8 @@ Changed your mind and want to load a different set of fields from the open parqu
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/addremove.png)
 This will let you skip the File Analysis step
+
+***
 
 ## Record Offset (Navigating Files with Many Records)
 By default the first 1000 records are loaded and displayed within the utility.  
@@ -46,4 +50,5 @@ This option can be located at the top right portion of the UI
 6. This can be confirmed by looking at the status bar:
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/1000to2000.png)
+
 You can increase the record count to view a larger window of records.
