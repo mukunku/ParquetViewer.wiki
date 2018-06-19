@@ -5,5 +5,5 @@
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open.png)
 
 2. Select the Parquet File you'd like to open
-The file must be available on the machine running the Parquet File Viewer.
-Ability to read files directly from S3 is not available at this time.
+* The file must be available on the machine running the Parquet File Viewer.
+* Ability to read files directly from S3 is not available at this time.
