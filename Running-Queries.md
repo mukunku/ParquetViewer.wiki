@@ -28,7 +28,7 @@ To execute you may either hit Enter or click the Execute button. The grid below 
 
 The Clear button will only remove the filter from the results in the grid below and will not clear the query text that you have entered.
 
-| Before Query | After Query |
+| Before Clear | After Clear |
 | ------------ | ----------- |
 | ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/afterquery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/beforequery.png) |
 
