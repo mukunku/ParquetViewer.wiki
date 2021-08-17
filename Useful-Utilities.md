@@ -1,6 +1,6 @@
 The Parquet Viewer contains some unique bonus utilities that strive to make every developer's day a little bit easier. 
 
-These are located under the '**Tools**' menu:
+These are located under the '**Tools**' menu.
 
 ## Get SQL Create Table Scripts
 
