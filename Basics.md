@@ -7,9 +7,8 @@
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open2.png)
 
-3. Once file analysis is done, select the fields you would like loaded.
+3. Select the fields you would like loaded.
 * The lesser the amount of fields selected the faster the data will be loaded
-* File analysis might take several minutes depending on the Parquet file's size (Multiple GB's)
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/fieldselection.png)
 
