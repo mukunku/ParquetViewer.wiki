@@ -35,9 +35,9 @@ The Clear button will only remove the filter from the results in the grid below 
 It should be noted that queries will not run against the entire Parquet file but rather only the records that have been loaded into memory. For more information please see [Query Scope](https://github.com/mukunku/ParquetViewer/wiki/Running-Queries#query-scope).
 
 ## Query Scope
-Currently, queries that are run only apply to records that have been loaded into the application (First 1000 records by default).
+Currently, queries that are run only apply to records that have been loaded into the application (First 1000 records by default). To run your queries against more records you must increase the Record Count so that more data from the Apache Parquet file is loaded into the application. 
 
-To run your queries against more records you must increase the Record Count so that more data from the Apache Parquet file is loaded into the application. Loading more data into the application requires more RAM so this might become troublesome for really large files. See [Tips For Large Files](https://github.com/mukunku/ParquetViewer/wiki/Tips-For-Large-Files) for some hints on how to deal with that.
+Loading more data into the application requires more RAM so this might become troublesome for really large files. See [Tips For Large Files](https://github.com/mukunku/ParquetViewer/wiki/Tips-For-Large-Files) for some hints on how to deal with that.
 
 
 	
