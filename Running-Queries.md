@@ -15,7 +15,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 | String | WHERE field_name LIKE '%value%' <br> WHERE field_name = 'string value' |
 | Using Multiple Conditions | WHERE (field_1 > #01/01/2000# AND field_1 < #01/01/2001#) OR field_2 = 100 OR field_3 = 'string value' |
 	
-### Running the query
+## Running the query
 The query can be entered in the Query Box located at the top of the UI:
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/querybox.png)
