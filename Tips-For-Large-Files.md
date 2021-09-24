@@ -1,6 +1,6 @@
 Here are some tips on how to traverse larger Parquet files:
 
-### Adjust how many records will be loaded:
+### Adjust how many records will be loaded
 By default, the application will only load and display the first 1000 records within the Parquet file. This is because records must be loaded into memory in order to be displayed. And this might not be possible for larger Parquet files with a lot of records.
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/recordcount.png)
@@ -10,7 +10,7 @@ By default, the application will only load and display the first 1000 records wi
 * Selecting too much will cause a crash
 * Reducing the amount of fields to display will help reduce the memory footprint.
 
-### Load only fields you care about:
+### Load only fields you care about
 By default the application will try to load all the fields within the Parquet file into the UI. This might be okay for smaller files but when dealing with larger files selecting all the fields might not be very efficient
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/subsetfields.png)
