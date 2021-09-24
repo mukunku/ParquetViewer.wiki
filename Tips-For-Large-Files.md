@@ -1,4 +1,4 @@
-Here are some tips on how to traverse larger Parquet files:
+Here are some tips on how to traverse larger Parquet files.
 
 # Adjust how many records will be loaded
 By default, the application will only load and display the first 1000 records within the Parquet file. This is because records must be loaded into memory in order to be displayed. And this might not be possible for larger Parquet files with a lot of records.
