@@ -45,7 +45,7 @@ This option can be located at the top right portion of the UI
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/0to1000.png)
 
-4. In order to look at the next 1000 records, you must increase the Record Offset by 1000:
+4. In order to look at the next 1000 records, you must increase the Record Offset by 1000
 5. The utility will automatically load the next 1000 records
 6. This can be confirmed by looking at the status bar:
 
