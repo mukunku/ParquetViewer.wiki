@@ -1,4 +1,4 @@
-## How to Open a Parquet File for Viewing
+## Open a Parquet File for Viewing
 1. Go to File → Open (CTRL + O)
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open.png)
