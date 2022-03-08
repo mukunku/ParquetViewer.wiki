@@ -18,7 +18,7 @@
 
 ***
 
-## Selected Fields
+## Select Fields
 Changed your mind and want to load a different set of fields from the open parquet file? 
 
 * Go to Edit → Add/Remove Fields (CTRL + F)
@@ -29,7 +29,7 @@ This will let you skip the File Analysis step
 
 ***
 
-## Record Offset (Navigating Files with Many Records)
+## Record Offset (Navigating Files)
 By default the first 1000 records are loaded and displayed within the utility.  
 In order to look at the second 1000, for example, you must increase the Record Offset option:
 
