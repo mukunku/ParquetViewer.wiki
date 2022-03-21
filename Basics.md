@@ -1,20 +1,20 @@
 ## Open a Parquet File for Viewing
 1. Go to File → Open (CTRL + O)
 
-![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open.png)
+    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open.png)
 
 2. Select the Parquet File you'd like to open    
 
-![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open2.png)
+    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open2.png)
 
 3. Select the fields you would like loaded.
-* The lesser the amount of fields selected the faster the data will be loaded
+    * The lesser the amount of fields selected the faster the data will be loaded
 
-![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/fieldselection.png)
+    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/fieldselection.png)
 
 4. By default the first 1000 records will be displayed in the UI
-* This is because records need to be loaded into memory in order to be displayed
-* This can be adjusted by the settings in the top-right corner
+    * This is because records need to be loaded into memory in order to be displayed
+    * This can be adjusted by the settings in the top-right corner
 
 ***
 
