@@ -14,7 +14,7 @@
 
 4. By default the first 1000 records will be displayed in the UI
     * This is because records need to be loaded into memory in order to be displayed
-    * This can be adjusted by the settings in the top-right corner
+    * This can be adjusted by the settings in the top-right corner (see [Record Offset](https://github.com/mukunku/ParquetViewer/wiki/Running-Queries#record-offset))
 
 ***
 
