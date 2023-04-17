@@ -1,6 +1,4 @@
-Parquet Viewer contains some bonus utilities that strive to make every developer's day a little bit easier. 
-
-These are located under the '**Tools**' menu.
+Tools are located under the '**Tools**' menu.
 
 ## Get SQL Create Table Scripts
 
