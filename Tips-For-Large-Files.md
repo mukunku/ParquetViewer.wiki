@@ -17,6 +17,6 @@ By default the application will try to load all the fields within the Parquet fi
 
 Reducing the amount of fields to load will decrease load times and reduce memory usage allowing more records to be loaded into memory for display
 
-# Use the default column sizing
+# Use default column sizing
 Using the `Columns and Contents` column sizing option comes at a performance cost because the utility needs to go through all the cells and determine the minimum width necessary to show all contents. Using the `Default` or `Column Names` options will provide a performance boost.
 
