@@ -23,9 +23,6 @@
     * Files with the `.parquet` extension will be loaded. If none are found, all files will be loaded regardless of extension.  
 3. Select the fields you would like loaded
     * The lesser the amount of fields selected the faster the data will be loaded
-
-    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/fieldselection.png)
-
 4. By default the first 1000 records will be displayed in the UI
     * This is because records need to be loaded into memory in order to be displayed
     * This can be adjusted by the settings in the top-right corner
