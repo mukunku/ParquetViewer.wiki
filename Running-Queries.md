@@ -15,6 +15,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 | Numeric | WHERE field_name <= 123.4 |
 | String | WHERE field_name LIKE '%value%' <br> WHERE field_name = 'equals value' <br> WHERE field_name <> 'not equals' |
 | Using Multiple Conditions | WHERE (field_1 > #01/01/2000# AND field_1 < #01/01/2001#) OR field_2 <> 100 OR field_3 = 'string value' |
+| List/Map | WHERE my_list LIKE '%elem1%' OR my_map = '(a,1)' OR my_map LIKE '%elem1%' |
 	
 ## Running the query
 The query can be entered in the Query Box located at the top of the UI:
