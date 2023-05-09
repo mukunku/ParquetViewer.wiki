@@ -15,7 +15,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 | Numeric | WHERE field_name <= 123.4 |
 | String | WHERE field_name LIKE '%value%' <br> WHERE field_name = 'equals value' <br> WHERE field_name <> 'not equals' |
 | Using Multiple Conditions | WHERE (field_1 > #01/01/2000# AND field_1 < #01/01/2001#) OR field_2 <> 100 OR field_3 = 'string value' |
-| List/Map <sup>[[v2.7.0]](https://github.com/mukunku/ParquetViewer/releases/tag/v2.7.0.2)</sup> | WHERE my_list LIKE '%elem1%' <br> WHERE my_map = '(a,1)' <br> WHERE my_map LIKE '%key_or_value%' |
+| List/Map <sup>[[v2.7.0]](https://github.com/mukunku/ParquetViewer/releases/tag/v2.7.0.3)</sup> | WHERE my_list LIKE '%elem1%' <br> WHERE my_map = '(a,1)' <br> WHERE my_map LIKE '%key_or_value%' |
 	
 ## Running the query
 The query can be entered in the Query Box located at the top of the UI:
