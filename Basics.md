@@ -19,7 +19,7 @@
 ## Open a Folder for Viewing
 1. Go to File → Open Folder (CTRL + SHIFT + O)
 2. Select the folder containing your partitioned parquet data
-    * All parquet files in the folder and its subfolders will be loaded in alphabetical order
+    * All parquet files in the folder and its subfolders will be loaded in alphabetical order based on their relative file paths.
     * Files with the `.parquet` extension will be loaded. If none are found, all files will be loaded regardless of extension.  
 3. Select the fields you would like loaded
     * The lesser the amount of fields selected the faster the data will be loaded
