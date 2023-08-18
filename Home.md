@@ -1,5 +1,3 @@
-# User Guide
-
 ## Getting started
 
 To get started using ParquetViewer checkout the [Basics](https://github.com/mukunku/ParquetViewer/wiki/Basics) page. It contains information on how to open parquet files and navigate them.
