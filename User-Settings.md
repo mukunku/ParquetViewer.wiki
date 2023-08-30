@@ -1,4 +1,4 @@
-This page lists user configurable settings that affect how Parquet Viewer works.
+This page lists user configurable settings that affect how ParquetViewer works.
 
 | Setting | Explanation |
 | ------------ | ---------- |
