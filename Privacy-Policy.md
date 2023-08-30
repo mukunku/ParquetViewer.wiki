@@ -13,4 +13,4 @@ The app uploads anonymous usage data to Amplitude, our analytics provider. Parqu
 
 ## How to Opt-in / Opt-out
 
-You may toggle analytics sharing on/off at any time by clicking on `Help → Share Usage Data`
+You may toggle analytics sharing on/off at any time by clicking `Help → Share Usage Data`
