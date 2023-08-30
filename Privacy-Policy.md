@@ -6,7 +6,7 @@ Data being shared can be seen in [AllEvents.cs](https://github.com/mukunku/Parqu
 
 ## Privacy Policy
 
-The app uploads the anonymous usage data to Amplitude, the app's analytics provider. ParquetViewer values user privacy at the utmost level and commits to the following:
+The app uploads anonymous usage data to Amplitude, our analytics provider. ParquetViewer values user privacy at the utmost level and commits to the following:
 * Users are always opted-out by default and need to opt-in to share anonymous usage data.
 * PII is never logged. (Example: IP address, country, etc. is **never** recorded)
 * Parquet data is **never** logged.
