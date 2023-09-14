@@ -2,7 +2,7 @@ Utilities are located under the '**Tools**' menu.
 
 ## Get SQL Create Table Scripts
 
-This utility will generate an ANSI SQL 'CREATE TABLE' script matching the schema of the currently loaded parquet file. This is handy if a SQL table is needed that matches the schema of the parquet file. Or if the data types of each field needs to be quickly analyzed for any reason.
+This utility will generate an ANSI SQL 'CREATE TABLE' script matching the schema of the currently loaded parquet file. This is handy if a SQL table is needed that matches the schema of the parquet file.
 
 The script will contain only selected fields.
 
