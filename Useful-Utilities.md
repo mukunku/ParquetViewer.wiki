@@ -1,4 +1,4 @@
-Tools are located under the '**Tools**' menu.
+Utilities are located under the '**Tools**' menu.
 
 ## Get SQL Create Table Scripts
 
