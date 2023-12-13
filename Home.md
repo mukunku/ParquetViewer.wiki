@@ -1,10 +1,15 @@
-## Getting started
+## Getting Started
 
 To get started using ParquetViewer checkout the [Basics](https://github.com/mukunku/ParquetViewer/wiki/Basics) page. It contains information on how to open parquet files and navigate them.
 
 ## Running SQL Queries
 
 To learn more about how to run queries on your parquet data, checkout the [Running Queries](https://github.com/mukunku/ParquetViewer/wiki/Running-Queries) page.
+
+## Video Tutorials
+Video tutorials created by the community can be found below
+* [Introduction on how to use ParquetViewer](https://youtu.be/YV4WjdRv8mc?t=211)
+* [How to install .NET Desktop Runtime 7 and run ParquetViewer for the first time](https://www.youtube.com/watch?v=3sQi9Y7BFBw)
 
 ## Learn More
 
