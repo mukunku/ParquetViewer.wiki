@@ -4,7 +4,7 @@ To get started using ParquetViewer checkout the [Basics](https://github.com/muku
 
 ## Running SQL Queries
 
-To learn more about how to apply predicates on your parquet data, checkout the [Running Queries](https://github.com/mukunku/ParquetViewer/wiki/Running-Queries) page.
+To learn more about how to query your parquet data using predicates, checkout the [Running Queries](https://github.com/mukunku/ParquetViewer/wiki/Running-Queries) page.
 
 ## Video Tutorials
 Video tutorials created by the community can be found below
