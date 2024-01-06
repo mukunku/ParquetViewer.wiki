@@ -17,7 +17,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 | Using Multiple Conditions | WHERE (field_1 > #01/01/2000# AND field_1 < #01/01/2001#) OR field_2 <> 100 OR field_3 = 'string value' |
 | List/Map/Struct | WHERE my_list LIKE '%elem1%' <br> WHERE my_map = '(a,1)' <br> WHERE my_map LIKE '%key_or_value%' <br> WHERE my_struct LIKE '%field1_value%' |
 
-List, Map, and Struct fields are automatically cast to string type for querying.
+List, Map, and Struct fields are automatically cast to String type for querying.
 
 ## Running the query
 The query can be entered in the Query Box located at the top of the UI:
