@@ -65,10 +65,14 @@ This option can be located at the top right portion of the UI
 Note: You can increase the record count to view a larger window of records.
 
 ## Record Count (Row Count)
-Determines how many records (aka rows) will be loaded from the open parquet file(s). By default ParquetViewer loads 1000 records when opening a new file. To load more data from your files into ParquetViewer increase this value as needed. Keeping in mind that loading more records will require more system memory.
+Determines how many records (aka rows) will be loaded from the open parquet file(s). By default ParquetViewer loads 1000 records when opening a new file. 
 
 ![record count screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/3f04091d-3b5d-4472-9df6-fc8c52f401e6)
 
-You may also click the `Load all records` button next to the Record Count to load all the rows available in the open Parquet file(s). If the button is disabled, that means all records have been loaded and there are no more records to load.
+To load more data from your files into ParquetViewer increase this value as needed. Keeping in mind that loading more records will require more system memory.
+
+You may also click the `Load all records` button next to the Record Count to load all the rows available in the open Parquet file(s).
 
 ![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/f5e05521-6c46-4219-abcc-2a9f69861a16)
+
+If the button is disabled, that means all records have been loaded and there are no more records to load.
