@@ -44,7 +44,7 @@ This will let you skip the File Analysis step
 By default the first 1000 records are loaded and displayed within the utility.  
 In order to look at the second 1000, for example, you must increase the Record Offset option:
 
-![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/recordoffset.png)
+![record offset screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/f54103d9-fa44-4af9-a408-1652e9b02e8e)
 
 This option can be located at the top right portion of the UI
 
@@ -63,3 +63,12 @@ This option can be located at the top right portion of the UI
     ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/1000to2000.png)
 
 Note: You can increase the record count to view a larger window of records.
+
+## Record Count (Row Count)
+Determines how many records (aka rows) will be loaded from the open parquet file(s). By default ParquetViewer loads 1000 records when opening a new file. To load more data from your files into ParquetViewer increase this value as needed. Keeping in mind that loading more records will require more system memory.
+
+![record count screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/3f04091d-3b5d-4472-9df6-fc8c52f401e6)
+
+You may also click the `Load all records` button next to the Record Count to load all the rows available in the open Parquet file(s). If the button is disabled, that means all records have been loaded and there are no more records to load.
+
+![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/f5e05521-6c46-4219-abcc-2a9f69861a16)
