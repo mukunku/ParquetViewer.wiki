@@ -75,4 +75,4 @@ You may also click the `Load all records` button next to the Record Count to loa
 
 ![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/f5e05521-6c46-4219-abcc-2a9f69861a16)
 
-If the button is disabled, that means all records have been loaded and there are no more records to load.
+Note: If the button is disabled, that means all records have been loaded and there are no more records to load.
