@@ -71,7 +71,7 @@ Determines how many records (aka rows) will be loaded from the open parquet file
 
 To load more data from your files into ParquetViewer increase this value as needed. Keeping in mind that loading more records will require more system memory.
 
-You may also click the `Load all records` button next to the Record Count to load all the rows available in the open Parquet file(s).
+You may also click the `Load all records (Ctrl+E)` button next to the Record Count to load all the rows available in the open Parquet file(s).
 
 ![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/f5e05521-6c46-4219-abcc-2a9f69861a16)
 
