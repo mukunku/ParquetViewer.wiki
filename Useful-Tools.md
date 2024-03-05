@@ -1,10 +1,10 @@
-Utilities are located under the '**Tools**' menu.
+Tools are located under the '**Tools**' menu.
 
 ## Get SQL Create Table Scripts
 
-This utility will generate an ANSI SQL 'CREATE TABLE' script matching the schema of the currently loaded parquet file. This is handy if a SQL table is needed that matches the schema of the parquet file.
+This tool will generate an ANSI SQL 'CREATE TABLE' script matching the schema of the currently loaded parquet file. This is handy if a SQL table is needed that matches the schema of the parquet file.
 
-The script will contain only selected fields.
+The script will contain only loaded fields.
 
 ## Metadata Viewer
 
