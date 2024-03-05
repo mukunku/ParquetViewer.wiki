@@ -16,7 +16,7 @@ Video tutorials created by the community can be found below
 To learn more about ParquetViewer and its features, take a look at these other pages in the wiki.
 
 * [Tips For Large Files](https://github.com/mukunku/ParquetViewer/wiki/Tips-For-Large-Files)
-* [Useful Utilities](https://github.com/mukunku/ParquetViewer/wiki/Useful-Utilities)
+* [Useful Tools](https://github.com/mukunku/ParquetViewer/wiki/Useful-Tools)
 * [User Settings](https://github.com/mukunku/ParquetViewer/wiki/User-Settings)
 * [Privacy Policy](https://github.com/mukunku/ParquetViewer/wiki/Privacy-Policy)
 
