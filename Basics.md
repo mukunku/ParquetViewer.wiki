@@ -76,3 +76,27 @@ You may also click the `Load all records (Ctrl+E)` button next to the Record Cou
 ![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/479e3a98-80eb-43ac-9b00-5f21f5bef2f1)
 
 Note: If the button is disabled, that means all records have been loaded and there are no more records to load.
+
+## `ParquetViewer.exe` vs `ParquetViewer_SelfContained.exe`
+
+Differences between app variants are shown in the following table:
+
+<table>
+<tr>
+<th></th>
+<th>ParquetViewer.exe</th>
+<th>ParquetViewer_SelfContained.exe</th>
+</tr>
+<tr>
+<td>App Startup Speed</td>
+<td>Fast</td>
+<td>Slow</td>
+</tr>
+<tr>
+<td>Needs .NET Desktop Runtime</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</table>
+
+Both versions of the app are equivalent in performance when in comes to opening parquet files. 
