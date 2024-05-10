@@ -77,10 +77,9 @@ You may also click the `Load all records (Ctrl+E)` button next to the Record Cou
 
 Note: If the button is disabled, that means all records have been loaded and there are no more records to load.
 
-## `ParquetViewer.exe` vs `ParquetViewer_SelfContained.exe`
+## Self Contained Executable
 
 Differences between app variants are shown in the following table:
-
 <table>
 <tr>
 <th></th>
