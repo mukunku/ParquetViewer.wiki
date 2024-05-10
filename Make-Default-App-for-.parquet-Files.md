@@ -4,7 +4,7 @@ Making ParquetViewer the default app on your system for files with the `.parquet
 
 There are two ways to make ParquetViewer your default app for parquet files.
 
-# Option 1 - Use the in-app Checkbox
+## Option 1 - Use the in-app Checkbox
 This is the simplest and quickest option. 
 1. After downloading ParquetViewer go to the `Help → About` page<br> 
   ![screenshot of the options in the Help menu](https://github.com/mukunku/ParquetViewer/assets/4502154/31c5564c-4f68-4534-89f2-9e03da0ac994)
@@ -15,7 +15,7 @@ This is the simplest and quickest option.
 4. Done!<br>
   ![small image showing the file association checkbox being checked](https://github.com/mukunku/ParquetViewer/assets/4502154/0bb2a6b7-d814-4fe1-a68f-10671593738a)
 
-# Option 2 - Use Windows File Association
+## Option 2 - Use Windows File Association
 This is the default Windows file association method.
 
 1. Right click any `.parquet` file on your system and go to `Properties`<br>
