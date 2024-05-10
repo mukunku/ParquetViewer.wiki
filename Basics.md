@@ -73,6 +73,6 @@ To load more data from your files into ParquetViewer increase this value as need
 
 You may also click the `Load all records (Ctrl+E)` button next to the Record Count to load all the rows available in the open Parquet file(s).
 
-![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/f5e05521-6c46-4219-abcc-2a9f69861a16)
+![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/479e3a98-80eb-43ac-9b00-5f21f5bef2f1)
 
 Note: If the button is disabled, that means all records have been loaded and there are no more records to load.
