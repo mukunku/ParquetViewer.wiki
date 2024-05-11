@@ -11,6 +11,29 @@ Video tutorials created by the community can be found below
 * [Introduction on how to use ParquetViewer](https://youtu.be/YV4WjdRv8mc?t=211)
 * [How to install .NET Desktop Runtime 7 and run ParquetViewer for the first time](https://www.youtube.com/watch?v=3sQi9Y7BFBw)
 
+## Self Contained Executable
+
+Differences between app variants are shown in the following table:
+<table>
+<tr>
+<th></th>
+<th>ParquetViewer.exe</th>
+<th>ParquetViewer_SelfContained.exe</th>
+</tr>
+<tr>
+<td>App Startup Speed</td>
+<td>Fast</td>
+<td>Slow</td>
+</tr>
+<tr>
+<td>Needs .NET Desktop Runtime</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+</table>
+
+Both versions of the app are equivalent in performance when it comes to opening parquet files. 
+
 ## Learn More
 
 To learn more about ParquetViewer and its features, take a look at these other pages in the wiki.
