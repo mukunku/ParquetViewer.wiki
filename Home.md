@@ -9,7 +9,7 @@ To learn more about how to query your parquet data using predicates, checkout th
 ## Video Tutorials
 Video tutorials created by the community can be found below
 * [Introduction on how to use ParquetViewer](https://youtu.be/YV4WjdRv8mc?t=211)
-* [How to install .NET Desktop Runtime 7 and run ParquetViewer for the first time](https://www.youtube.com/watch?v=3sQi9Y7BFBw)
+* [How to install .NET Desktop Runtime and run ParquetViewer for the first time](https://www.youtube.com/watch?v=3sQi9Y7BFBw)
 
 ## Learn More
 
