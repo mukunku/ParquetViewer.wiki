@@ -24,7 +24,7 @@ Notes:
 
 ### Escaping field names
 
-You will need to escape field names with square brackets if they contain spaces or punctuation:
+Field names containing spaces or punctuation must be escaped with square brackets:
 ```
 WHERE [field with spaces and punctuation!] <> 'not equals'
 ```
