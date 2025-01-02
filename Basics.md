@@ -36,8 +36,6 @@ Changed your mind and want to load a different set of fields from the open parqu
 
 ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/addremove.png)
 
-This will let you skip the File Analysis step
-
 ***
 
 ## Record Offset (Navigating Files)
