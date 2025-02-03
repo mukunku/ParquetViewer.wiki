@@ -38,6 +38,19 @@ Changed your mind and want to load a different set of fields from the open parqu
 
 ***
 
+## Record Count (Row Count)
+Determines how many records (aka rows) will be loaded from the open parquet file(s). By default ParquetViewer loads 1000 records when opening a new file. 
+
+![record count screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/3f04091d-3b5d-4472-9df6-fc8c52f401e6)
+
+To load more data from your files into ParquetViewer increase this value as needed. Keeping in mind that loading more records will require more system memory.
+
+You may also click the `Load all records (Ctrl+E)` button next to the Record Count to load all the rows available in the open parquet file(s).
+
+![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/479e3a98-80eb-43ac-9b00-5f21f5bef2f1)
+
+Note: If the button is disabled, all records have been loaded and there are no more records to load.
+
 ## Record Offset (Navigating Files)
 By default the first 1000 records are loaded and displayed within the utility.  
 In order to look at the second 1000, for example, you must increase the Record Offset option:
@@ -59,18 +72,3 @@ This option can be located at the top right portion of the UI
 6. This can be confirmed by looking at the status bar:
 
     ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/1000to2000.png)
-
-Note: You can increase the record count to view a larger window of records.
-
-## Record Count (Row Count)
-Determines how many records (aka rows) will be loaded from the open parquet file(s). By default ParquetViewer loads 1000 records when opening a new file. 
-
-![record count screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/3f04091d-3b5d-4472-9df6-fc8c52f401e6)
-
-To load more data from your files into ParquetViewer increase this value as needed. Keeping in mind that loading more records will require more system memory.
-
-You may also click the `Load all records (Ctrl+E)` button next to the Record Count to load all the rows available in the open parquet file(s).
-
-![Load all records button screenshot](https://github.com/mukunku/ParquetViewer/assets/4502154/479e3a98-80eb-43ac-9b00-5f21f5bef2f1)
-
-Note: If the button is disabled, all records have been loaded and there are no more records to load.
