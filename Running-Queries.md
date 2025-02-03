@@ -11,7 +11,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 | Type of Data | Example(s) |
 | ------------ | ---------- |
 | NULL Check | WHERE field_name IS NULL <br> WHERE field_name IS NOT NULL | 
-| Datetime | WHERE field_name >= #2000/12/31#|
+| Datetime | WHERE field_name >= #2000/12/31 00:00:00#|
 | Numeric | WHERE field_name <= 123.4 <br> WHERE field_name <> 10 |
 | String | WHERE field_name LIKE '%value%' <br> WHERE field_name = 'equals value' <br> WHERE field_name <> 'not equals' |
 | Using Multiple Conditions | WHERE (field_1 > #2000/01/01# AND field_1 < #2001/01/01#) OR field_2 <> 100 OR field_3 = 'string value' |
