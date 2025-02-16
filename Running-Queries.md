@@ -38,13 +38,13 @@ To execute you may either hit Enter or click the Execute button. The grid below 
 
 | Before Query | After Query |
 | ------------ | ----------- |
-| ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/beforequery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/afterquery.png) |
+| ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/beforequery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/afterquery.png) |
 
 The Clear button will only remove the filter from the results in the grid below and will not clear the query text that you have entered. You may hit the Esc key while editing the query to quickly clear any existing query filters.
 
 | Before Clear | After Clear |
 | ------------ | ----------- |
-| ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/afterquery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/beforequery.png) |
+| ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/afterquery.png) | ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/beforequery.png) |
 
 It should be noted that queries will not run against the entire Parquet file but rather only the records that have been loaded into memory. For more information please see [Query Scope](https://github.com/mukunku/ParquetViewer/wiki/Running-Queries#query-scope).
 
