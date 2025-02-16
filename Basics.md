@@ -1,16 +1,16 @@
 ## Open a Parquet File for Viewing
 1. Go to File → Open (CTRL + O)
 
-    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open.png)
+    ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/open.png)
 
 2. Select the Parquet File you'd like to open    
 
-    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/open2.png)
+    ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/open2.png)
 
 3. Select the fields you would like loaded
     * The lesser the amount of fields selected the faster the data will be loaded
 
-    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/fieldselection.png)
+    ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/fieldselection.png)
 
 4. By default the first 1000 records will be displayed in the UI
     * This is because records need to be loaded into memory in order to be displayed
@@ -34,7 +34,7 @@ Changed your mind and want to load a different set of fields from the open parqu
 
 * Go to Edit → Add/Remove Fields (CTRL + F)
 
-![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/addremove.png)
+![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/addremove.png)
 
 ***
 
@@ -71,4 +71,4 @@ This option can be located at the top right portion of the UI
 5. The utility will automatically load the next 1000 records
 6. This can be confirmed by looking at the status bar:
 
-    ![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/1000to2000.png)
+    ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/1000to2000.png)
