@@ -32,7 +32,7 @@ WHERE [field with spaces and punctuation!] <> 'not equals'
 ## Running the query
 The query can be entered in the Query Box located at the top of the UI:
 
-![](https://github.com/mukunku/ParquetViewer/blob/master/wiki_images/querybox.png)
+![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/querybox.png)
 
 To execute you may either hit Enter or click the Execute button. The grid below will be updated with your results. This can be verified by looking at the bottom-left side of the status bar which will show how many records have been filtered by the query:
 
