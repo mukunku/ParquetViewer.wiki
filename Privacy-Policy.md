@@ -2,7 +2,7 @@
 
 Starting with [version 2.7.1](https://github.com/mukunku/ParquetViewer/releases/tag/v2.7.1) the app gives users the ability to opt-in to share anonymous usage data; helping make the app better. 
 
-Data being shared can be seen in [AllEvents.cs](https://github.com/mukunku/ParquetViewer/blob/master/src/ParquetViewer/Analytics/AllEvents.cs)
+Data being shared can be seen in [AllEvents.cs](https://github.com/mukunku/ParquetViewer/blob/main/src/ParquetViewer/Analytics/AllEvents.cs)
 
 ## Privacy Policy
 
