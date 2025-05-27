@@ -2,4 +2,4 @@ Free code signing provided by [SignPath.io](https://about.signpath.io/), certifi
 
 * Authors: [mukunku](https://github.com/mukunku)
 
-[Privacy Policy](https://github.com/mukunku/ParquetViewer/wiki/Privacy-Policy)
+Also see: [Privacy Policy](https://github.com/mukunku/ParquetViewer/wiki/Privacy-Policy)
