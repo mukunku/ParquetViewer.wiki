@@ -42,4 +42,5 @@ To learn more about ParquetViewer and its features, take a look at these other p
 * [Useful Tools](https://github.com/mukunku/ParquetViewer/wiki/Useful-Tools)
 * [User Settings](https://github.com/mukunku/ParquetViewer/wiki/User-Settings)
 * [Privacy Policy](https://github.com/mukunku/ParquetViewer/wiki/Privacy-Policy)
+* [Code Signing Policy](https://github.com/mukunku/ParquetViewer/wiki/Code-signing-policy)
 * [Make Default App for .parquet Files](https://github.com/mukunku/ParquetViewer/wiki/Make-Default-App-for-.parquet-Files)
