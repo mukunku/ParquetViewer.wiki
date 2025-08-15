@@ -13,7 +13,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 | NULL Check | WHERE field_name IS NULL <br> WHERE field_name IS NOT NULL | 
 | Datetime | WHERE field_name >= #2000-12-31# <br> WHERE field_name = #2000-01-13 01:00:00# |
 | Numeric | WHERE field_name <= 123.4 <br> WHERE field_name <> 10 |
-| String | WHERE field_name LIKE '%value%' <br> WHERE field_name NOT LIKE '%value%' <br> WHERE field_name = 'equals value' <br> WHERE field_name <> 'not equals' |
+| String<br><br><sub>Wildcards:<br>% = any sequence of characters<br>_ = any single character</sub> | WHERE field_name LIKE '%value%' <br> WHERE field_name NOT LIKE '%value%' <br> WHERE field_name = 'equals value' <br> WHERE field_name <> 'not equals' |
 | IN Check | WHERE field_name IN ('value1', 'value2') <br> WHERE field_name NOT IN (1, 2)
 | Using Multiple Conditions | WHERE (field_1 = 0 AND field_2 <> 'value') OR field_3 IS NULL |
 | Arithmetic (+, -, *, /)| WHERE field_1 * (field_2 / field3) <= 100 |
