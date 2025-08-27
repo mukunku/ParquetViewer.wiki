@@ -11,7 +11,8 @@ This is the simplest and quickest way to make ParquetViewer your default applica
 2. Click the checkbox where it says `Associate with .parquet files`<br>
   ![Help about page screenshot for version 3.0.0.0](https://github.com/mukunku/ParquetViewer/assets/4502154/13261f28-7ff1-45db-ae4a-b4d2fe432f52)
 3. Click `Yes` on the UAC prompt as the change requires Administrator access<br>
-  ![parquetviewer.exe windows UAC request prompt](https://github.com/mukunku/ParquetViewer/assets/4502154/a4bf1833-16fc-4557-9826-d605fb1d8342)
+  ![parquetviewer.exe windows UAC request prompt](https://github.com/user-attachments/assets/03faf6c2-c06e-4031-a7b7-235c2ceb9bf8)
+
 4. Done!<br>
   ![small image showing the file association checkbox being checked](https://github.com/mukunku/ParquetViewer/assets/4502154/0bb2a6b7-d814-4fe1-a68f-10671593738a)
 
