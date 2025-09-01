@@ -16,7 +16,7 @@ The syntax is very similar to SQL except for how Dates are handled. Example quer
 | String<br><br><sub>Wildcards:<br>% = any sequence of characters<br>_ = any single character</sub> | WHERE field_name LIKE '%value%' <br> WHERE field_name NOT LIKE '%value%' <br> WHERE field_name = 'equals value' <br> WHERE field_name <> 'not equals' |
 | IN Check | WHERE field_name IN ('value1', 'value2') <br> WHERE field_name NOT IN (1, 2)
 | Using Multiple Conditions | WHERE (field_1 = 0 AND field_2 <> 'value') OR field_3 IS NULL |
-| Arithmetic (+, -, *, /)| WHERE field_1 * (field_2 / field3) <= 100 |
+| Arithmetic (+, -, *, /)| WHERE field_1 * (field_2 / field_3) <= 100 |
 
 Notes: 
 * List, Map, and Struct fields are automatically cast to String type as JSON for querying.
