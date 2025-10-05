@@ -110,7 +110,7 @@ Note: Unlike date format changes, this formatting change won't affect file expor
 
 ### Binary Data
 
-By default binary data will be rendered in Hexadecimal digits: `A0-B1-C2-...`. However by right-clicking the header of such a column users can select from a list of different rendering options.
+By default, binary data will be rendered in Hexadecimal digits: `A0-B1-C2-...`. However by right-clicking the header of such a column users can select from a list of different rendering options.
 
 The three default options are:
 * Hex (Default)
