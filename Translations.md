@@ -8,4 +8,3 @@ If you'd like to help improve ParquetViewer by providing translations for a lang
    * It includes `tr-TR` translations in addition to the default `en-US` text as examples of how to prepare your translations.
 2. Fill out the `NewLanguageValue` column for all line items.
 3. Open a new translation ticket in the repo: TBD
-4. Next, your translations will be reviewed and hopefully merged!
