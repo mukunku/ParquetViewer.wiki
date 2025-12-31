@@ -7,4 +7,4 @@ If you'd like to help improve ParquetViewer by providing translations for a lang
    * This template is automatically updated via [this workflow](https://github.com/mukunku/ParquetViewer/actions/workflows/generate-translations-template.yaml).
    * It includes `tr-TR` translations in addition to the default `en-US` text as examples of how to prepare your translations.
 2. Fill out the `NewLanguageValue` column for all line items.
-3. Open a new translation ticket in the repo: TBD
+3. Open a new translation ticket in the repo: https://github.com/mukunku/ParquetViewer/issues/new/choose
