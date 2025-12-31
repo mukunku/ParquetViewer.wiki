@@ -1,1 +1,11 @@
-Details coming soon...
+Starting with [v3.5.1](https://github.com/mukunku/ParquetViewer/releases/tag/v3.5.1.0) ParquetViewer supports basic localization features. This allows users to switch the UI language from the Help -> Language menu. 
+
+# How to Submit translations for a new Language
+
+If you'd like to help improve ParquetViewer by providing translations for a language that is currently not supported:
+1. Download [translation_template.csv](https://github.com/mukunku/ParquetViewer/blob/v3.5.1-release/.github/ISSUE_TEMPLATE/translation_template.csv)
+   * This template is automatically update via this workflow.
+   * The template includes `tr-TR` translations in addition to the default `en-US` text as examples of how to prepare your translations.
+2. Fill out the `NewLanguageValue` column for all line items.
+3. Open a new translation ticket in the repo: TBD
+4. Next, your translations will be reviewed and hopefully merged!
