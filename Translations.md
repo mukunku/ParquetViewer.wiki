@@ -1,6 +1,6 @@
 Starting with [v3.5.1](https://github.com/mukunku/ParquetViewer/releases/tag/v3.5.1.0) ParquetViewer supports basic localization features. This allows users to switch the UI language from the Help -> Language menu. 
 
-# How to Submit translations for a new Language
+# How to Submit Translations for a New Language
 
 If you'd like to help improve ParquetViewer by providing translations for a language that is currently not supported:
 1. Download [translation_template.csv](https://github.com/mukunku/ParquetViewer/blob/v3.5.1-release/.github/ISSUE_TEMPLATE/translation_template.csv)
