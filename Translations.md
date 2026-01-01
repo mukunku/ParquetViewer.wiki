@@ -9,6 +9,6 @@ If you'd like to help improve ParquetViewer by providing translations for a lang
    * Your translations should be based on the `EnglishValue` column.
    * The `TurkishValue` column can be ignored. It is only provided as an additional example of how to structure your translations.
 3. Open a new translation ticket in the repo: https://github.com/mukunku/ParquetViewer/issues/new/choose
-   * Put the language (e.g. `es`) or culture (e.g. `es-UY`) in the title.
+   * Put the ISO language (e.g. `es`) or culture (e.g. `es-UY`) code in the title.
       * List of language codes: http://www.lingoes.net/en/translator/langcode.htm
    * Attach your `.csv` file to the issue for review.
