@@ -3,7 +3,7 @@ Starting with [v3.5.1](https://github.com/mukunku/ParquetViewer/releases/tag/v3.
 # How to Submit Translations for a New Language
 
 If you'd like to help improve ParquetViewer by providing translations for a language that is currently not supported:
-1. Download [translation_template.csv](https://github.com/mukunku/ParquetViewer/blob/v3.5.1-release/.github/ISSUE_TEMPLATE/translation_template.csv)
+1. Download [translation_template.csv](https://github.com/mukunku/ParquetViewer/blob/main/.github/ISSUE_TEMPLATE/translation_template.csv)
    * This template is kept up-to-date via [this workflow](https://github.com/mukunku/ParquetViewer/actions/workflows/generate-translations-template.yaml).
 2. Fill out the `NewLanguageValue` column for all line items.
    * Your translations should be based on the `EnglishValue` column.
