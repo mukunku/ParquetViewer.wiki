@@ -86,7 +86,7 @@ By right-clicking on the header of a column of this type you will be presented w
 * Scientific (Default)
 * Decimal
 
-Scientific rendering is the more accurate and default option. But decimal rendering is useful when dealing with very small/large fractions if the user doesn't prefer scientific notations:
+Scientific rendering is the more accurate and default option. But decimal rendering can be useful for readability when dealing with very small/large fractions:
 <table>
 <thead>
 <tr>
