@@ -40,6 +40,7 @@ To learn more about ParquetViewer and its features, take a look at these other p
 
 * [Tips For Large Files](https://github.com/mukunku/ParquetViewer/wiki/Tips-For-Large-Files)
 * [Useful Tools](https://github.com/mukunku/ParquetViewer/wiki/Useful-Tools)
+* [Advanced Guide](https://github.com/mukunku/ParquetViewer/wiki/Advanced-Guide)
 * [User Settings](https://github.com/mukunku/ParquetViewer/wiki/User-Settings)
 * [Translations](https://github.com/mukunku/ParquetViewer/wiki/Translations)
 * [Privacy Policy](https://github.com/mukunku/ParquetViewer/wiki/Privacy-Policy)
