@@ -30,9 +30,14 @@ Differences between app variants are shown in the following table:
 <td>Yes</td>
 <td>No</td>
 </tr>
+<tr>
+<td>Parquet Engine(s)</td>
+<td>ParquetNET</td>
+<td>ParquetNET + DuckDB</td>
+</tr>
 </table>
 
-Both versions of the app are equivalent in performance when it comes to opening parquet files. 
+To keep the regular executable size reasonable the DuckDB parquet engine is only included with the SelfContained version. This means the SelfContained version might be able to open files that the regular version cannot but is a bit slower to launch comparatively.
 
 ## Learn More
 
