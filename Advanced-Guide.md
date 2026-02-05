@@ -1,4 +1,4 @@
-This page shared details on some of the more advanced, and possibly less visible, functionality of ParquetViewer tailored to power users.
+This page shares details on some of the more advanced, and possibly less visible, functionality of ParquetViewer tailored to power users.
 
 ## Column Formatting
 It is possible to control how ParquetViewer renders some data types.
