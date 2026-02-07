@@ -60,12 +60,17 @@ If a Struct field conforms to the [HuggingFace image format](https://huggingface
 }
 ```
 
-**Example:**<br>
-![middle-click](https://github.com/user-attachments/assets/b0c0a479-1f7b-4879-8fb1-7ec721a4fa4e)
+<details>
+<summary><b>Example:</b></summary>
+<img alt="middle-click" src="https://github.com/user-attachments/assets/b0c0a479-1f7b-4879-8fb1-7ec721a4fa4e"/>
+</details>
 
 ## Freezing Columns
 If the horizontal scroll bar is visible you may right-click on the header of any column to freeze it and all columns before it. This allows those columns to always be visible when horizontally scrolling within the main grid of ParquetViewer.
 
-![freeze-column](https://github.com/user-attachments/assets/0b92d5b8-18ad-49fe-945f-ee87f98ea0fb)
+<details>
+<summary><b>Example:</b></summary>
+<img alt="freeze-column" src="https://github.com/user-attachments/assets/0b92d5b8-18ad-49fe-945f-ee87f98ea0fb" />
+</details>
 
 It's worth noting that columns can be re-arranged by dragging and dropping them.
