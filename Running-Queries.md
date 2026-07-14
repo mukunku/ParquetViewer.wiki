@@ -54,12 +54,6 @@ Queries that are run apply to records that have been loaded into the application
 
 Loading more data into the application requires more system memory so this might become troublesome for really large files. See [Tips For Large Files](https://github.com/mukunku/ParquetViewer/wiki/Tips-For-Large-Files) for some hints on how to deal with that.
 
+### More Tools
 
-	
- 
-	
-
-	
-
-	
-
+If a more robust sql solution is required that can execute against the entire file, checkout our sister project: [DuckSQL](https://github.com/mukunku/DuckSQL).
