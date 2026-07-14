@@ -56,4 +56,4 @@ Loading more data into the application requires more system memory so this might
 
 ### More Tools
 
-If a more robust sql solution is required that can execute against the entire file, checkout our sister project: [DuckSQL](https://github.com/mukunku/DuckSQL).
+If a more robust sql solution is required that can execute against the entire file, check out our sister project: [DuckSQL](https://github.com/mukunku/DuckSQL).
