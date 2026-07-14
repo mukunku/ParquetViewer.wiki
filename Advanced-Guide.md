@@ -1,13 +1,13 @@
 This page shares details on some of the less visible functionality of ParquetViewer tailored to power users.
 
-## Column Formatting
+# Column Formatting
 It is possible to control how ParquetViewer renders some data types.
 
-### Date / DateTime
+## Date / DateTime
 
 By default, datetime values are rendered in the user's local format. However, you can globally control the format used for both rendering and exporting via the `Edit → Date Format` options. See: [User Settings](https://github.com/mukunku/ParquetViewer/wiki/User-Settings) for more details.
 
-### Float / Double
+## Float / Double
 
 By right-clicking on the header of a column of this type you will be presented with two rendering options:
 * Scientific (Default)
@@ -35,7 +35,7 @@ Scientific rendering is the more accurate and default option. But decimal render
 
 Note: Unlike date format changes, this formatting change won't affect file exports. 
 
-### Binary Data
+## Binary Data
 
 By default, binary data will be rendered in hexadecimal digits: `A0-B1-C2-...`. However by right-clicking the header of such a column users can select from a list of different rendering options.
 
@@ -48,7 +48,34 @@ The three default options are:
 
 Note: Unlike date format changes, this formatting change won't affect file exports. 
 
-## Middle-Click Image Peek
+## String (Word Wrap)
+If any visible cell's text in a string column is cut off, right-clicking on that column's header will present a **Wrap Text** option in the context menu.
+
+<img width="195" height="91" alt="{19DA8437-14C3-45D1-9D92-B1B5CFF63E66}" src="https://github.com/user-attachments/assets/2079bb63-816e-467f-96fb-ab7a3e518b84" />
+
+
+Selecting it wraps the column's text as needed and expands row heights to fit. The option only appears while at least one visible cell is actually cut off.
+
+<table>
+<thead>
+<tr>
+<th>Word Wrap Off (Default)</th>
+<th>Word Wrap On</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<img width="353" height="219" alt="before" src="https://github.com/user-attachments/assets/9e19721d-5baa-4508-994d-3cb76575b719" />
+</td>
+<td>
+<img width="353" height="230" alt="after" src="https://github.com/user-attachments/assets/2f1e1df3-e453-4732-9f68-53e277803d5c" />
+</td>
+</tr>
+</tbody>
+</table>
+
+# Middle-Click Image Peek
 
 If a Struct field conforms to the [HuggingFace image format](https://huggingface.co/docs/hub/en/datasets-image#parquet-format) you may middle-mouse click on the field to directly quick peek at the image, skipping the step to open the Struct itself first.
 
@@ -65,7 +92,7 @@ If a Struct field conforms to the [HuggingFace image format](https://huggingface
 <img alt="middle-click" src="https://github.com/user-attachments/assets/b0c0a479-1f7b-4879-8fb1-7ec721a4fa4e"/>
 </details>
 
-## Freezing Columns
+# Freezing Columns
 If the horizontal scroll bar is visible you may right-click on the header of any column to freeze it and all columns before it. This allows those columns to always be visible when horizontally scrolling within the main grid of ParquetViewer.
 
 <details>
