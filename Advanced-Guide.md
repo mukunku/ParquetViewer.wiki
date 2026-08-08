@@ -55,7 +55,8 @@ If any visible cell's text in a string column is cut off, right-clicking on that
 
 
 Selecting it wraps the column's text as needed and expands row heights to fit. The option only appears while at least one visible cell is actually cut off.
-
+<details>
+<summary><b>Example:</b></summary>
 <table>
 <thead>
 <tr>
@@ -74,6 +75,7 @@ Selecting it wraps the column's text as needed and expands row heights to fit. T
 </tr>
 </tbody>
 </table>
+</details>
 
 # Middle-Click Image Peek
 
