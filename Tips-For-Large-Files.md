@@ -5,7 +5,7 @@ By default the application will try to load all the fields within the Parquet fi
 
 ![](https://github.com/mukunku/ParquetViewer/blob/main/wiki_images/subsetfields.png)
 
-Reducing the amount of fields to load will decrease load times and reduce memory usage, allowing more records to be loaded into memory for display.
+Reducing the amount of fields to load will decrease load times and reduce memory usage, allowing more records to be loaded into memory for display and querying.
 
 # View your file in smaller chunks
 If your Parquet file has too many records it might not be possible to load all of them into memory. 
