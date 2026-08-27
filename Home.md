@@ -11,7 +11,7 @@ Video tutorials created by the community can be found below
 * [Introduction on how to use ParquetViewer](https://youtu.be/YV4WjdRv8mc?t=211)
 * [How to install .NET Desktop Runtime and run ParquetViewer for the first time](https://www.youtube.com/watch?v=3sQi9Y7BFBw)
 
-## Self Contained Executable
+## Self-Contained Executable
 
 Differences between app variants are shown in the following table:
 <table>
@@ -37,7 +37,7 @@ Differences between app variants are shown in the following table:
 </tr>
 </table>
 
-To keep the regular executable size reasonable the DuckDB parquet engine is only included with the SelfContained version. This means the SelfContained version might be able to open files that the regular version cannot but is a bit slower to launch comparatively.
+To keep the regular executable size reasonable the DuckDB parquet engine is only included with the self-contained version. This means the self-contained version might be able to open files that the regular version cannot but is a bit slower to launch comparatively.
 
 ## Learn More
 
